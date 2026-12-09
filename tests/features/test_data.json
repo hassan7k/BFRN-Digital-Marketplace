@@ -1,0 +1,27 @@
+{
+  "orderId": "BRFN-DEMO-001",
+  "orderTotal": 100.0,
+  "commissionRate": 0.05,
+  "orderItems": [
+    {
+      "producerId": "PROD-A",
+      "productId": "APPLE-01",
+      "unitPrice": 10.0,
+      "quantity": 2
+    },
+    {
+      "producerId": "PROD-A",
+      "productId": "JAM-01",
+      "unitPrice": 5.0,
+      "quantity": 4
+    },
+    {
+      "producerId": "PROD-B",
+      "productId": "BREAD-01",
+      "unitPrice": 20.0,
+      "quantity": 2
+    }
+  ],
+  "paymentShouldSucceed": true,
+  "allProducersCanFulfil": true
+}
