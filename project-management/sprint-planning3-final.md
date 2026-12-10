@@ -26,9 +26,9 @@ Complete, integrate and demonstrate both major functionalities of the BRFN Digit
 | BRFN-014 | Integrate process variables and data flows | High | Group | Process variables and data are correctly passed between activities and processes. | In Progress – Yusuf integrated Functionality 2 variables and message correlation |
 | BRFN-015 | Implement alternative and exception flows | High | Group | Alternative outcomes and exception-handling routes are implemented and tested where applicable. | In Progress – Yusuf tested confirmed incident route; alternative route not verified |
 | BRFN-016 | Test end-to-end process execution | High | Group | Both operational processes successfully execute in Camunda, including relevant decision and exception paths. | In Progress – Yusuf demonstrated Functionality 2 end-to-end |
-| BRFN-017 | Review consistency across project models and implementation | Medium | Group | i* models, strategic BPMN, operational BPMN and executable implementations remain consistent. | Not Started |
+| BRFN-017 | Review consistency across project models and implementation | Medium | Group | i* models, strategic BPMN, operational BPMN and executable implementations remain consistent. | Complete |
 | BRFN-018 | Review legal, ethical, social and professional considerations | Medium | Feras | Relevant considerations are documented and addressed within the project. | Complete |
-| BRFN-019 | Finalise and audit the project repository | Medium | Yusuf | GitHub repository contains organised source code, BPMN files, forms, tests, documentation and contribution evidence. | In Progress – source, forms, tests and evidence uploaded; final BPMN and README to verify |
+| BRFN-019 | Finalise and audit the project repository | Medium | Yusuf | GitHub repository contains organised source code, BPMN files, forms, tests, documentation and contribution evidence. | Complete |
 | BRFN-020 | Prepare final integration and in-class demonstration | High | Group | Both functionalities are integrated and ready to be demonstrated. | In Progress – Yusuf demonstrated Functionality 2 locally |
 
 ### 4. Deliverables
