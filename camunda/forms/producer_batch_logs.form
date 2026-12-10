@@ -1,0 +1,39 @@
+{
+  "components": [
+    {
+      "label": "Batch ID",
+      "type": "textfield",
+      "key": "batchId",
+      "id": "Field_batchId",
+      "layout": {
+        "row": "Row_0",
+        "columns": null
+      },
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Batch and hygiene records",
+      "type": "textarea",
+      "key": "hygieneRecords",
+      "id": "Field_hygieneRecords",
+      "layout": {
+        "row": "Row_1",
+        "columns": null
+      },
+      "validate": {
+        "required": true
+      }
+    }
+  ],
+  "type": "default",
+  "id": "producer_batch_logs",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.9.0",
+  "schemaVersion": 19,
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.54.0"
+  }
+}

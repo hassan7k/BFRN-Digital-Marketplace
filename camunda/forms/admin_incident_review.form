@@ -1,0 +1,49 @@
+{
+  "components": [
+    {
+      "label": "Incident ID",
+      "type": "textfield",
+      "key": "incidentId",
+      "id": "Field_incidentId",
+      "layout": {
+        "row": "Row_0",
+        "columns": null
+      },
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Incident confirmed?",
+      "values": [
+        {
+          "label": "Yes",
+          "value": "yes"
+        },
+        {
+          "label": "No",
+          "value": "no"
+        }
+      ],
+      "type": "radio",
+      "key": "decision",
+      "id": "Field_incidentConfirmed",
+      "layout": {
+        "row": "Row_1",
+        "columns": null
+      },
+      "validate": {
+        "required": true
+      }
+    }
+  ],
+  "type": "default",
+  "id": "admin_incident_review",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.9.0",
+  "schemaVersion": 19,
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.54.0"
+  }
+}

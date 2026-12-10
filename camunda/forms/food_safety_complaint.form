@@ -1,0 +1,65 @@
+{
+  "components": [
+    {
+      "label": "Customer ID",
+      "type": "textfield",
+      "key": "customerId",
+      "id": "Field_customerId",
+      "layout": {
+        "row": "Row_0",
+        "columns": null
+      },
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Order ID",
+      "type": "textfield",
+      "key": "orderId",
+      "id": "Field_orderId",
+      "layout": {
+        "row": "Row_1",
+        "columns": null
+      },
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Batch ID",
+      "type": "textfield",
+      "key": "batchId",
+      "id": "Field_batchId",
+      "layout": {
+        "row": "Row_2",
+        "columns": null
+      },
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Describe food safety issue",
+      "type": "textarea",
+      "key": "issue",
+      "id": "Field_issue",
+      "layout": {
+        "row": "Row_3",
+        "columns": null
+      },
+      "validate": {
+        "required": true
+      }
+    }
+  ],
+  "type": "default",
+  "id": "food_safety_complaint",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.9.0",
+  "schemaVersion": 19,
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.54.0"
+  }
+}
