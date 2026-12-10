@@ -1,0 +1,131 @@
+{
+  "components": [
+    {
+      "key": "orderId",
+      "label": "Order reference",
+      "type": "textfield",
+      "description": "Unique reference for this order, e.g. BRFN-TEST-002.",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "key": "customerName",
+      "label": "Customer name",
+      "type": "textfield",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "key": "customerEmail",
+      "label": "Customer email",
+      "type": "textfield",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "key": "deliveryAddress",
+      "label": "Delivery address",
+      "type": "textarea",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "key": "orderItemsJson",
+      "label": "Basket items (JSON)",
+      "type": "textarea",
+      "description": "Enter an array of items. Each item must contain producerId, productId, unitPrice and quantity. Example: [{\"producerId\":\"PROD-001\",\"productId\":\"APPLE-001\",\"unitPrice\":3.5,\"quantity\":10}].",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "key": "orderTotal",
+      "label": "Order total (\u00a3)",
+      "type": "number",
+      "validate": {
+        "required": true,
+        "min": 0.01
+      }
+    },
+    {
+      "key": "commissionRate",
+      "label": "Marketplace commission rate",
+      "type": "number",
+      "defaultValue": 0.05,
+      "validate": {
+        "required": true,
+        "min": 0,
+        "max": 1
+      }
+    },
+    {
+      "key": "stockAvailable",
+      "label": "Stock confirmed across producers?",
+      "type": "radio",
+      "values": [
+        {
+          "label": "Yes",
+          "value": true
+        },
+        {
+          "label": "No",
+          "value": false
+        }
+      ],
+      "defaultValue": true,
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "key": "paymentShouldSucceed",
+      "label": "Sandbox payment result",
+      "type": "radio",
+      "values": [
+        {
+          "label": "Approve payment",
+          "value": true
+        },
+        {
+          "label": "Simulate payment decline",
+          "value": false
+        }
+      ],
+      "defaultValue": true,
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "key": "allProducersCanFulfil",
+      "label": "Can all producers fulfil their items?",
+      "type": "radio",
+      "values": [
+        {
+          "label": "Yes",
+          "value": true
+        },
+        {
+          "label": "No",
+          "value": false
+        }
+      ],
+      "defaultValue": true,
+      "validate": {
+        "required": true
+      }
+    }
+  ],
+  "type": "default",
+  "id": "brfn-submit-order-form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.52.0"
+  }
+}

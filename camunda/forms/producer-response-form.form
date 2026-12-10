@@ -1,0 +1,63 @@
+{
+  "components": [
+    {
+      "key": "producerId",
+      "label": "Producer ID",
+      "type": "textfield",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "key": "producerDecision",
+      "label": "Producer response",
+      "type": "radio",
+      "values": [
+        {
+          "label": "Accept sub-order",
+          "value": true
+        },
+        {
+          "label": "Reject sub-order",
+          "value": false
+        }
+      ],
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "key": "rejectionReason",
+      "label": "Reason for rejection (if applicable)",
+      "type": "textarea",
+      "validate": {
+        "required": false
+      }
+    },
+    {
+      "key": "fulfilmentNotes",
+      "label": "Fulfilment notes",
+      "type": "textarea",
+      "validate": {
+        "required": false
+      }
+    },
+    {
+      "key": "estimatedReadyDate",
+      "label": "Estimated ready date",
+      "type": "textfield",
+      "description": "Enter a date in YYYY-MM-DD format.",
+      "validate": {
+        "required": false
+      }
+    }
+  ],
+  "type": "default",
+  "id": "producer-response-form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.52.0"
+  }
+}
