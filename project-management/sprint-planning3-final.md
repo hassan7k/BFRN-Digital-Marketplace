@@ -61,9 +61,7 @@ By the end of Sprint 3, the group aims to have:
 ### 6. Progress Review
 
 - **Completed work:** Yusuf implemented Python business logic and Camunda job workers, configured three food safety forms, integrated service tasks, process variables and message correlation, configured Camunda 8.9 locally, and deployed and executed Functionality 2. All four participant processes completed successfully on the confirmed incident route, with ten completed worker jobs. Yusuf also contributed automated tests and uploaded source code, forms, tests and seven evidence screenshots to GitHub.
-- **Outstanding work:** Yusuf to verify that the final executable Camunda 8 BPMN is committed, complete setup instructions and test the alternative stock restoration route. Other group tasks remain subject to confirmation.
-- **Risks encountered:** Yusuf encountered unavailable Camunda Cloud trial clusters, model version compatibility and form deployment issues. These were resolved for the demonstrated workflow using a local Camunda 8.9 environment.
-- **Next actions:** Yusuf to verify the final BPMN and README in GitHub and capture evidence of the alternative route if time permits. Remaining group actions to be updated following group discussions.
+
 
 ### 7. Sprint Review Notes
 
